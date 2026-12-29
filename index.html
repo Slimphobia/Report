@@ -1,1 +1,98 @@
-https://github.com/Slimphobia/Report/edit/main/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1F6EA9">
+<link rel="manifest" href="manifest.webmanifest">
+
+<title>Dobsy Field App</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #F3F3F3;
+  margin: 0;
+  color: #173c56;
+}
+
+.wrap {
+  max-width: 600px;
+  margin: auto;
+  padding: 18px;
+}
+
+header {
+  background: #1F6EA9;
+  color: white;
+  padding: 24px;
+  border-bottom: 7px solid #B40000;
+  border-radius: 12px;
+}
+
+.card {
+  display: block;
+  background: white;
+  margin: 18px 0;
+  padding: 23px;
+  border-left: 7px solid #B40000;
+  border-radius: 12px;
+  color: #1F6EA9;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+small {
+  font-size: 0.8rem;
+  color: #345;
+  display: block;
+  margin-top: 8px;
+  font-weight: normal;
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+<h1>DOBSY</h1>
+<strong>PEST CONTROL SERVICES</strong>
+<p>Field Service App</p>
+</header>
+
+<a class="card" href="inspection.html">
+🔍 Pest Inspection
+<small>Cockroaches, bed bugs, rodents and other pests</small>
+</a>
+
+<a class="card" href="treatment.html">
+🧪 Pest Treatment Report
+<small>Products, treatment photographs and PDF reports</small>
+</a>
+
+<a class="card"
+href="https://form.jotform.com/dobsypestcontrol/Quote"
+target="_blank"
+rel="noopener noreferrer">
+📋 Request a Quote
+<small>Open the Dobsy Pest Control quotation form</small>
+</a>
+
+<p>
+Export report backups regularly.
+Your data stays on this device unless you export it.
+</p>
+
+</div>
+
+<script>
+if ('serviceWorker' in navigator &&
+    location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
+
+</body>
+</html>
